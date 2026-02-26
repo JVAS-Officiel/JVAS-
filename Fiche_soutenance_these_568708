@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><img src="images/IMG-20260210-WA0096.jpg" width="150">
+    <meta charset="UTF-8">
+    <title>JVAS – Jeunes Volontaires en Actions Sociales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #1e88e5;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        a {
+            color: #1e88e5;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JVAS</h1>
+    <p>Jeunes Volontaires en Actions Sociales</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Qui sommes-nous ?</h2>
+        <p>
+            Nous sommes une organisation humanitaire dédiée à apporter des solutions concrètes et durables
+            aux communautés vulnérables. Notre mission est de promouvoir l'égalité, le bien-être et la dignité
+            des individus en répondant aux besoins essentiels de la vie.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Domaines d’intervention</h2>
+        <ul>
+            <li>Éducation</li>
+            <li>Santé</li>
+            <li>Tourisme & Environnement</li>
+        </ul>
+    </div><img src="images/IMG-20260203-WA0254.jpg" width="300">
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>📞 Téléphone : 93841634</p>
+        <p>📧 Email : <a href="mailto:jvas.volontaire@yahoo.com">jvas.volontaire@yahoo.com</a></p>
+        <p>🌐 Facebook :
+            <a href="https://www.facebook.com/profile.php?id=100077355781532" target="_blank">
+                Page JVAS
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 JVAS – Tous droits réservés</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>JVAS – Jeunes Volontaires en Actions Sociales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #1e88e5;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        a {
+            color: #1e88e5;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JVAS</h1>
+    <p>Jeunes Volontaires en Actions Sociales</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Qui sommes-nous ?</h2>
+        <p>
+            Nous sommes une organisation humanitaire dédiée à apporter des solutions concrètes et durables
+            aux communautés vulnérables. Notre mission est de promouvoir l'égalité, le bien-être et la dignité
+            des individus en répondant aux besoins essentiels de la vie.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Domaines d’intervention</h2>
+        <ul>
+            <li>Éducation</li>
+            <li>Santé</li>
+            <li>Tourisme & Environnement</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>📞 Téléphone : 93841634</p>
+        <p>📧 Email : <a href="mailto:jvas.volontaire@yahoo.com">jvas.volontaire@yahoo.com</a></p>
+        <p>🌐 Facebook :
+            <a href="https://www.facebook.com/profile.php?id=100077355781532" target="_blank">
+                Page JVAS
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 JVAS – Tous droits réservés</p>
+</footer>
+
+</body>
+</html> 
